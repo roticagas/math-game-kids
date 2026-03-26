@@ -72,7 +72,7 @@ export default function App() {
             >
               <span className="text-xl">{cfg.emoji}</span>
               <span>{cfg.label}</span>
-              <span className={`text-xs font-bold ${difficulty === key ? 'text-purple-400' : 'text-white/60'}`}>{cfg.desc}</span>
+              <span className={`text-xs font-bold ${difficulty === key ? 'text-purple-400' : 'text-white/60'}`}>{cfg.descCount}</span>
             </button>
           ))}
         </div>

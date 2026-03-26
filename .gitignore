@@ -9610,3 +9610,8 @@
 /.idea/vcs.xml
 /.claude/launch.json
 /.claude/settings.local.json
+/dist/assets/index-CmkM5x2P.js
+/dist/assets/index-vExYQ_fW.css
+/dist/index.html
+/node_modules/.tmp/tsconfig.app.tsbuildinfo
+/node_modules/.tmp/tsconfig.node.tsbuildinfo
